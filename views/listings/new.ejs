@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>wonderlust</title>
+</head>
+<body>
+    <h1>new listing</h1>
+    <form method="post" action="/listings">
+        <label for="title">title</label>
+        <input type="text" name="title" id="title" required placeholder="Enter Title">
+        <br>
+        <label for="description">description</label>
+        <input type="text" name="description" id="description" required placeholder="description">
+        <br>
+        <label for="price">price</label>
+        <input type="number" name="price" id="price" required placeholder="Price">
+        <br>
+        <label for="location">location</label>
+        <input type="text" name="location" id="location" required placeholder="location">
+        <br>
+        <label for=""country">country</label>
+        <input type="text" name="country" id="country" required placeholder="country">
+        <br>
+        <label for="image_url">image url</label>
+        <input type="text" name="image_url" id="image_url"  placeholder="image url">
+        <br>
+        <button>create listing</button>
+    </form>
+</body>
+</html>

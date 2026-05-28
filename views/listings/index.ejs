@@ -1,0 +1,13 @@
+<%layout ("../views/layout/boilerplate") %>
+
+    <form method="get" action="/listings/new">
+        <button>create new listing</button>
+    </form>
+    <h3>all listings</h3>
+    <ul>
+         <% for(listings of all_listings){%>
+    <li><a href="/listings/<%=listings.id%>"> <%=listings.title%></a></li>
+    <% } %>
+    </ul>
+   
+

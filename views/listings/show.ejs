@@ -1,0 +1,19 @@
+
+    <%layout ("../views/layout/boilerplate") %>
+    <ul>
+    <li><%=listingData.title%></li>
+    <li><%=listingData.description%></li>
+    <li>&#8377;<%=listingData.price.toLocaleString("en-IN")%></li>
+    <li><%=listingData.location%></li>
+    <li><%=listingData.image_url%></li>
+    <img src="<%=listingData.image_url%>" alt="listing image" width="300px" height="200px">
+    <br><br>
+    <a href="/listings/<%=listingData.id%>/edit">edit listing</a>
+    <form method="post" action="/listings/<%=listingData.id%>/delete?_method=DELETE">
+        <button>delete listing</button>
+    </form>
+    <li><a href="/listings">back to all listings</a></li>
+
+
+
+    </ul>
