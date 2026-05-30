@@ -1,32 +1,76 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>wonderlust</title>
-</head>
-<body>
-    <h1>new listing</h1>
-    <form method="post" action="/listings">
-        <label for="title">title</label>
-        <input type="text" name="title" id="title" required placeholder="Enter Title">
-        <br>
-        <label for="description">description</label>
-        <input type="text" name="description" id="description" required placeholder="description">
-        <br>
-        <label for="price">price</label>
-        <input type="number" name="price" id="price" required placeholder="Price">
-        <br>
-        <label for="location">location</label>
-        <input type="text" name="location" id="location" required placeholder="location">
-        <br>
-        <label for=""country">country</label>
-        <input type="text" name="country" id="country" required placeholder="country">
-        <br>
-        <label for="image_url">image url</label>
-        <input type="text" name="image_url" id="image_url"  placeholder="image url">
-        <br>
-        <button>create listing</button>
+<% layout('/layout/boilerplate') %>
+<br />
+
+<div class="row justify-content-center">
+  <div class="col-md-8">
+    <h1>Create a New Listing</h1>
+    <form method="post" action="/listings" class="mb-3">
+      <div class="mb-3">
+        <label for="title"  class="form-label  j">Title</label>
+        <input
+          type="text"
+          name="listing[title]"
+          class="form-control"
+          required
+          placeholder="add a catchy title"
+        />
+      </div>
+
+      <div class="mb-3">
+        <label for="description" class="form-label j">Description</label>
+        <textarea
+          name="listing[description]"
+          class="form-control"
+          placeholder="Enter Description"
+        ></textarea>
+      </div>
+
+      <div class="row">
+        <div class="mb-3 col-4">
+          <label for="price" class="form-label j">Price</label>
+          <input
+            type="number"
+            name="listing[price]"
+            class="form-control"
+            placeholder="Price"
+            step="0.01"
+          />
+        </div>
+
+        <div class="mb-3 col-md-8">
+          <label for="country" class="form-label j">Country</label>
+          <input
+            type="text"
+            name="listing[country]"
+            class="form-control"
+            required
+            placeholder="Country"
+          />
+        </div>
+      </div>
+
+      <div class="mb-3">
+        <label for="location" class="form-label j">Location</label>
+        <input
+          type="text"
+          name="listing[location]"
+          class="form-control"
+          required
+          placeholder="Location"
+        />
+      </div>
+
+      <div class="mb-3">
+        <label for="image_url" class="form-label j">Image URL</label>
+        <input
+          type="text"
+          name="listing[image_url]"
+          class="form-control"
+          placeholder="Image URL"
+        />
+      </div>
+
+      <button type="submit" class="btn add-btn">create listing</button>
     </form>
-</body>
-</html>
+  </div>
+</div>

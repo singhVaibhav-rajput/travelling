@@ -1,3 +1,104 @@
 body{
-    background-color: skyblue;
+    font-family: "Plus Jakarta Sans", sans-serif !important;
+    display: flex;
+     flex-direction: column;
+      min-height: 100vh;
+      
+}
+.container{
+    flex: 1;
+}
+ .navbar{
+    height: 5rem;
+    background-color: white;
+     display: flex;
+     align-items: center;
+      justify-content: space-between;
+      padding: 0 2rem;
+      margin-bottom: 2rem;
+ }
+ .fa-compass{
+    font-size: 2rem;
+    color:#fe424d
+ }
+ .nav-link{
+    font-size: 1.5rem;
+    color: black !important;
+ }
+
+ .f-info-link a{
+    font-size: 1.5rem;
+    color: black !important;
+     text-decoration: none;
+     margin-right: 1rem;    
+ }
+ .f-info-links a:hover{
+    color: #fe424d !important;
+ }
+ .f-info-link, .f-info-socials, .f-info-brand{
+    display: flex;
+     align-items: center;
+      justify-content: center;
+      width:100%;
+      font-size: 1.1rem;
+       margin-right: 1rem;
+       transition: color 0.3s ease;
+ }
+ .f-info{
+    text-align: center;
+    height: 5rem;
+    background-color: white;
+     display: flex;
+     flex-wrap: wrap;
+      justify-content: center;
+      margin-top: 1rem;
+      margin-bottom: 1rem;
+ }
+ .f-info-social i{
+    color: #fe424d;
+     font-size: 1.5rem;
+      margin-right: 1rem;
+      transition: color 0.3s ease;
+ }
+ .f-info-socials a{
+    font-size: 1.5rem;
+    color: black !important;
+     text-decoration: none;
+     margin-right: 1rem;    
+ }
+ .card{
+    border:none !important;
+    margin-bottom: 2rem;
+     transition: transform 0.3s ease, box-shadow 0.3s ease;
+
+ }
+.card-img-top{
+    border-radius:1rem !important;
+    width:100%;
+    object-fit: cover !important    ;
+
+}
+.card-body{
+    padding:0rem !important;
+}
+.card-text p{
+    font-weight: 400 !important;
+}
+.listing-link{
+    text-decoration: none;
+}
+.card-img-overlay{
+    opacity:0;
+}
+.card-img-overlay:hover{
+    opacity: 0.5;
+    background-color: white;  
+}
+.add-btn{
+    background-color:#fe424d !important;
+     color: white !important;
+    border:none !important;
+}
+.j{
+    font-weight:bold !important;
 }
